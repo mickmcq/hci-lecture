@@ -16,7 +16,7 @@ set -uo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")" || exit 1
 
 dest=~/other/mickmcquaid.com/jekyll/mickmcq.github.io/hci
-EXTRA="14Conclusion"
+EXTRA=""
 
 dry=0
 [ "${1:-}" = --dry-run ] && dry=1

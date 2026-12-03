@@ -1,0 +1,92 @@
+---
+title: "14 Conclusion"
+---
+
+# [Week FOURTEEN]{.r-fit-text}
+
+# Intro
+
+On day one we ran a whole design process in an hour, on instinct: interview, needs, storyboard, index cards. Then we spent thirteen weeks taking that process apart: people, user research, interaction, interfaces, design, engineering, evaluation.
+
+In week one we admitted that this is an *analytical* approach, and asked you to always look for opportunities to integrate and synthesize. Today is that opportunity.
+
+This week's question: *now that you have seen all the parts, what do you do differently when you put them back together?*
+
+## Today
+
+- **Discussion 1:** which of the "enduring principles" actually endure?
+- **Activity 1:** day one, again, and this time we test
+- **Discussion 2:** what will you refuse to ship?
+- **Activity 2:** seven failures, one course
+
+# Discussions
+
+## We promised you "enduring principles." Which ones do you actually expect to endure?
+
+In week one we claimed that technology changes fast but people don't, and pointed at Fitts's Law, from the 1950s, as proof. Then nearly every week ended with an AI activity where the old ideas strained.
+
+*Name one idea from this course you would bet is still true in twenty years, and one you expect to be obsolete in five. Fitts's Law assumes a pointer and a target; heuristics assume a fixed interface; a controlled experiment assumes every participant gets the same system. When an agent acts on the user's behalf, which of these survive, and is what survives about the technology or about the person?*
+
+## What will you refuse to ship?
+
+Every part of the course handed you a tool that works equally well against the user: nudges and dark patterns share a mechanism, traces are more honest because nobody consented to them, and whoever chooses the metric chooses the product.
+
+*You are about to be the person in the room who knows how this works. Uber optimized for convenience over safety; the sleep score won arguments against how people actually felt; self-checkout handed the customer the cashier's job. None of those teams thought they were doing harm. Where is your line, who gets to draw it when your manager disagrees, and what evidence from this course would you bring to that meeting?*
+
+# Activities
+
+## Activity 1: Day one, again (~45 min)
+
+**Task:** Find your day-one partner (or a new one) and your day-one artifacts: the interview notes, the list of needs, the storyboard, and the index cards. If they are gone, take three minutes to reconstruct them from memory. First, redline your own work: for each phase, mark what you would do differently today and name the idea from the course that tells you so. Then do the step we skipped in August: swap cards and run a five-minute think-aloud on each other's prototype.
+
+**Produce:** A one-page redline with one change per phase, each tagged to a week or concept; one thing you would keep exactly as it was, and why instinct got it right; and the most surprising finding from your partner's think-aloud.
+
+---
+
+**Time:** 15 min redline · 12 min think-alouds (5 each, plus swap) · 18 min share-out
+
+**Debrief:** Which phase changed the most, and which the least? Was your day-one instinct wrong, or just unexamined? And what did the think-aloud find that your own redline missed?
+
+## Activity 1: Prompts for the redline
+
+- **Empathize (interview):** Did you ask leading questions? Did you hear what they *say* or learn what they *do*? What would you have observed instead of asked? (Weeks 4 and 5)
+- **Define (list of needs):** Are these needs, or features in disguise? Which motivation sits underneath them? Could one become a testable requirement? (Weeks 3 and 5)
+- **Ideate (storyboard):** Did you fixate on your first idea? Where are the peak and the end of the experience you drew? (Weeks 3 and 8)
+
+---
+
+- **Prototype (cards):** What must the user see, reach, and remember on each screen? Is a screen even the right interaction style? What happens after a mistake? (Weeks 2, 7, and 10)
+- **Test (skipped):** Before the think-aloud, write down what you expect to go wrong. Afterward: what would a lab experiment tell you about this app, and what would only show up in the field? (Weeks 11, 12, and 13)
+
+## Activity 2: Seven failures, one course (~45 min)
+
+**Task:** In groups of 3 to 4, take one of the case studies that opened our lectures (next slide). Each was introduced through the lens of a single week. Your job is to put the rest of the course to work on it: explain the failure again using at least three *other* parts of the course, then find the earliest moment in the project when someone could have caught it, and name the method that would have done so.
+
+**Produce:** A one-page pre-mortem: the failure in one sentence; three rows, each naming a part of the course, the mechanism it exposes, and the fix it implies; the earliest catch point and the method; and one part of the course you argue adds *nothing* to this case, with your reasoning.
+
+---
+
+**Time:** 25 min group work · 20 min share-out
+
+**Debrief:** Did the groups with different cases reach for the same parts of the course? Which method would have caught the most failures for the least money? And which failure would have happened anyway, no matter how good the HCI work was?
+
+## Activity 2: Pick a case
+
+- **Healthcare.gov (week 2, people):** an account was required before anyone could browse plans; the designers pictured enrollment, the users came to shop
+- **Google+ (week 3, people):** matched Facebook on features while everyone's relationships stayed put
+- **Uber (week 4, user research):** designed by its founders for themselves, for convenience over safety
+- **Wearable sleep score (week 5, user research):** an inference presented as a measurement, which then wins arguments against how you feel
+
+---
+
+- **Self-checkout (week 6, interaction):** checkout was not removed, it was reallocated to the customer
+- **Patient check-in kiosk (week 11, evaluation):** validated to post to the medical record, not to be completable by a sick 78-year-old
+- **Google Glass (week 13, evaluation):** delighted its self-selected testers, then met bystanders
+
+# One more thing
+
+- In week one we asked what job description you would be seeking after you graduate. Is your answer the same?
+- We said we wanted to educate your intuition, not replace it. Keep the day-one cards next to today's redline: that gap is what the course was for.
+- You are likely to know each other for years to come. Thank you for being people your classmates could rely on.
+
+{{< include endMatter.md >}}

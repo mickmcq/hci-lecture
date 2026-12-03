@@ -1,1 +1,1 @@
-../../../_seed/courses/appProtoStudio/endMatter.md
+../_seed/courses/hci/endMatter.md

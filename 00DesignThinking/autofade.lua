@@ -1,1 +1,1 @@
-../../../_seed/common/autofade.lua
+../_seed/common/autofade.lua
